@@ -1,0 +1,118 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Train departs in",
+  "group": "Countdown"
+ },
+ "mode": {
+  "type": "dropdown",
+  "label": "Counts down",
+  "value": "length",
+  "options": {
+   "length": "For a length of time",
+   "until": "Until a time of day"
+  },
+  "group": "Countdown"
+ },
+ "minutes": {
+  "type": "number",
+  "label": "Minutes",
+  "value": 10,
+  "min": 1,
+  "max": 600,
+  "group": "Countdown"
+ },
+ "until": {
+  "type": "text",
+  "label": "Until (24-hour time, e.g. 20:00)",
+  "value": "20:00",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When it ends",
+  "value": "All aboard",
+  "group": "Countdown"
+ },
+ "readyWord": {
+  "type": "text",
+  "label": "Side word before it starts",
+  "value": "READY",
+  "group": "Words"
+ },
+ "runningWord": {
+  "type": "text",
+  "label": "Side word while it runs",
+  "value": "LIVE",
+  "group": "Words"
+ },
+ "pausedWord": {
+  "type": "text",
+  "label": "Side word when paused",
+  "value": "PAUSED",
+  "group": "Words"
+ },
+ "doneWord": {
+  "type": "text",
+  "label": "Side word when it ends",
+  "value": "DONE",
+  "group": "Words"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Countdown"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Countdown"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Countdown"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 22,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}

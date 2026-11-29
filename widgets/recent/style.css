@@ -1,0 +1,37 @@
+@font-face{font-family:'Courier Prime';src:url(fonts/courier-prime-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Courier Prime';src:url(fonts/courier-prime-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Caveat';src:url(fonts/caveat-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Postcard: cream cards and kraft paper, ink outlines, a typewriter face (Courier Prime) and a
+   script (Caveat) for names and places. */
+.w { font-family: 'Courier Prime', monospace; color: #2E2118; font-size: var(--fz, 22px); }
+.hand { font-family: 'Caveat', cursive; font-weight: 700; }
+.pl { background: var(--plate); color: #2E2118; border: 3px solid #2E2118; border-radius: 6px; box-shadow: 0 5px 0 rgba(0,0,0,.25); box-sizing: border-box; }
+.ic { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wrap { overflow-wrap: anywhere; }
+.fill { position: absolute; inset: 0; display: flex; align-items: center; }
+
+.box { position: absolute; left: 4px; right: 4px; top: 2px; max-height: calc(100% - 10px); overflow: hidden; border-radius: 6px; box-shadow: 0 6px 0 rgba(0,0,0,.25); }
+.hd { display: flex; align-items: center; gap: 12px; background: #D2B27C; border-bottom: 3px solid #2E2118; padding: 5px 16px; }
+.ring { width: 18px; height: 18px; border-radius: 50%; border: 3px solid #2E2118; flex: none; box-sizing: border-box; }
+.ttl { font-size: 38px; line-height: 1.05; }
+.rw { display: flex; align-items: center; gap: 14px; padding: 7px 16px; border-top: 2px dashed rgba(46,33,24,.55); }
+.rw:first-child { border-top: 0; }
+.st { width: 46px; height: 46px; flex: none; box-sizing: border-box; border: 4px dotted #F6EEDC; background-clip: padding-box; outline: 2px solid #2E2118; outline-offset: -4px; display: flex; align-items: center; justify-content: center; color: #F6EEDC; }
+.tx { flex: 1; min-width: 0; }
+.nm { font-size: calc(var(--fz) * 1.2); font-weight: 700; line-height: 1.1; overflow-wrap: anywhere; }
+.ds { font-size: var(--fz); line-height: 1.15; overflow-wrap: anywhere; }
+.none { padding: 14px 16px; line-height: 1.3; }

@@ -1,0 +1,118 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Latest post",
+  "group": "List"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Everything",
+   "money": "Donations and cheers",
+   "subs": "Subs",
+   "follows": "Follows"
+  },
+  "group": "List"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 5,
+  "min": 1,
+  "max": 6,
+  "step": 1,
+  "group": "List"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "When there are none yet",
+  "value": "No post yet.",
+  "group": "List"
+ },
+ "followDetail": {
+  "type": "text",
+  "label": "After a follow",
+  "value": "new",
+  "group": "Words"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 22,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Word for follow",
+  "value": "FOLLOW",
+  "group": "Words"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Word for sub",
+  "value": "SUB",
+  "group": "Words"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Word for paid",
+  "value": "DONATION",
+  "group": "Words"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Word for cheer",
+  "value": "CHEER",
+  "group": "Words"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Word for raid",
+  "value": "RAID",
+  "group": "Words"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Word for redeem",
+  "value": "REDEEM",
+  "group": "Words"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Latest follower",
+  "value": true,
+  "group": "Show"
+ },
+ "showSub": {
+  "type": "checkbox",
+  "label": "Latest subscriber",
+  "value": true,
+  "group": "Show"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top donation",
+  "value": true,
+  "group": "Show"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Show"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds on each",
+  "value": 8,
+  "min": 3,
+  "max": 120,
+  "group": "Show"
+ },
+ "followWord": {
+  "type": "text",
+  "label": "Word for follower",
+  "value": "LATEST FOLLOW",
+  "group": "Words"
+ },
+ "subWord": {
+  "type": "text",
+  "label": "Word for subscriber",
+  "value": "LATEST SUB",
+  "group": "Words"
+ },
+ "topWord": {
+  "type": "text",
+  "label": "Word for top donation",
+  "value": "TOP DONATION",
+  "group": "Words"
+ },
+ "cheerWord": {
+  "type": "text",
+  "label": "Word for cheer",
+  "value": "LATEST CHEER",
+  "group": "Words"
+ },
+ "emptyWord": {
+  "type": "text",
+  "label": "Word when nothing yet",
+  "value": "NO POST YET",
+  "group": "Words"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 22,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}

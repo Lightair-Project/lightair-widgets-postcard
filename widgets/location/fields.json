@@ -1,0 +1,61 @@
+{
+ "lead": {
+  "type": "text",
+  "label": "Small words above the place",
+  "value": "NOW IN",
+  "group": "Place"
+ },
+ "place": {
+  "type": "text",
+  "label": "Place",
+  "value": "Kitsune Falls",
+  "group": "Place"
+ },
+ "region": {
+  "type": "text",
+  "label": "Region, country, day …",
+  "value": "Hokkaido, Japan · day 12",
+  "group": "Place"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 24,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}

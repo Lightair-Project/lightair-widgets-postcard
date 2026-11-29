@@ -1,0 +1,71 @@
+{
+ "timeZone": {
+  "type": "text",
+  "label": "Time zone (e.g. Asia/Tokyo; empty: this computer's)",
+  "value": "",
+  "group": "Time"
+ },
+ "zone": {
+  "type": "text",
+  "label": "Zone name shown (e.g. JST; empty: the offset)",
+  "value": "",
+  "group": "Time"
+ },
+ "label": {
+  "type": "text",
+  "label": "Top word",
+  "value": "LOCAL",
+  "group": "Time"
+ },
+ "format": {
+  "type": "dropdown",
+  "label": "Clock",
+  "value": "24",
+  "options": {
+   "24": "24 hour",
+   "12": "12 hour"
+  },
+  "group": "Time"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 22,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}

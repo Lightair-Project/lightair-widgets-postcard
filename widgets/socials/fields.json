@@ -1,0 +1,63 @@
+{
+ "handles": {
+  "type": "textfield",
+  "label": "Handles (one per line, as Label | handle)",
+  "value": "Write to me | hello@nightowl.example\nVideos | /nightowl.videos\nFollow the trip | nightowl.example/route",
+  "group": "Socials"
+ },
+ "label": {
+  "type": "text",
+  "label": "Label for lines without one",
+  "value": "Write to me",
+  "group": "Socials"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds on each",
+  "value": 8,
+  "min": 3,
+  "max": 120,
+  "group": "Socials"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size (px)",
+  "value": 22,
+  "min": 22,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Stamp colours",
+  "value": "classic",
+  "options": {
+   "classic": "Classic",
+   "airmail": "Airmail (reds and blues)",
+   "sepia": "Sepia (browns)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Stamp red (postmark, goal, tags)",
+  "value": "#B3402E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 70,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion (stamps just fade in)",
+  "value": false,
+  "group": "Look"
+ }
+}
